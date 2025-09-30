@@ -4,36 +4,19 @@
     <base target="_top">
     <meta charset="UTF-8" name="robots" content="noindex">
     <title>1年後学期時間割</title>
-    <style type="text/css">
-        .timetable{
-            width: 80%;
-            aspect-ratio: 1/1;
-            margin: auto;
-            font-size: 1em;
-        }
-        .time{
-            font-size: 0.5em;
-        }
-        .place{
-            font-size: 0.7em;
-            color: grey;
-        }
-    </style>
-
-    <script type="text/javascript">
-
-    </script>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <h1>1年後学期時間割</h1>
+    <p>本日は<span id="day" class="day"></span>曜日です</p>
     <table border="1" class="timetable">
         <tr height="6.25%">
             <th width="6.25%"></th>
-            <th width="18.75%">月</th>
-            <th width="18.75%">火</th>
-            <th width="18.75%">水</th>
-            <th width="18.75%">木</th>
-            <th width="18.75%">金</th>
+            <th width="18.75%" id="day1">月</th>
+            <th width="18.75%" id="day2">火</th>
+            <th width="18.75%" id="day3">水</th>
+            <th width="18.75%" id="day4">木</th>
+            <th width="18.75%" id="day5">金</th>
         </tr>
         <tr height="18.75%">
             <th>1<br><div class="time">09:00<br>~<br>10:30</div></th>
@@ -61,22 +44,23 @@
         </tr>
         <tr height="18.75%">
             <th>4<br><div class="time">14:40<br>~<br>16:10</div></th>
-            <th>月</th>
+            <th></th>
             <th><a href="https://drive.google.com/file/d/1jHfvaAZe7kVgEmhoy94dJcbExrXakijZ/view?usp=drive_link">Academic Spoken English Ⅱ</a><br><div class="place">?</div></th>
             <th><a href="https://drive.google.com/file/d/1QuxAAqYeYYnmWq7S0HRbUk7_zNBgkz_9/view?usp=drive_link">物理学演習第二</a><br><div class="place">B102,201,202</div></th>
             <th><a href="https://drive.google.com/file/d/12LtqRK-2GKine860bAz0UUmUSm9CrNoC/view?usp=drive_link">基礎科学実験B2(秋)</a><br><div class="place">-</div></th>
-            <th>金</th>            
+            <th></th>            
         </tr>
         <tr height="18.75%">
             <th>5<br><div class="time">16:15<br>~<br>17:45</div></th>
-            <th>月</th>
-            <th>火</th>
-            <th>水</th>
+            <th></th>
+            <th></th>
+            <th></th>
             <th><a href="https://drive.google.com/file/d/12kZGZut0dA6rDewDVuCTVp9ucyukdWfa/view?usp=drive_link">化学概論第二</a><br><div class="place">?</div></th>
-            <th>金</th>            
+            <th></th>            
         </tr>
     </table>
     <p><a href="https://kyoumu.office.uec.ac.jp/timet/">教務課「■令和７年度　時間割」</a></p>
     <p>備考：「基礎科学実験A2」および「基礎科学実験B2」はいずれも木曜日3，4限であるが，秋ターム，冬ターム問わず情報が見られるために，3限に前者を，4限に後者を割り当てている．</p>
+    <script src="js/script.js"></script>
 </body>
 </html>
